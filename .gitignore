@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Obsolete model
+models/xgboost.joblib
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.zip
+.DS_Store
+Thumbs.db
